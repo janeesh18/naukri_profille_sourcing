@@ -1,7 +1,3 @@
-"""
-JD Parser UI - Streamlit Frontend
-Upload a JD → See extracted requirements → Get Naukri search suggestions
-"""
 
 import streamlit as st
 import requests
